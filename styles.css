@@ -1,0 +1,30 @@
+
+body {
+  background-color: aqua;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: blue;
+}
+
+h1 {
+  color: darkblue;
+}
+
+
+#home {
+  background-color: green; 
+}
+
+#about {
+  background-color: red;
+}
+
+#contact {
+  background-color: blue;
+}
+ background {
+  color: blueviolet;
+} 
